@@ -1,0 +1,14 @@
+__debug_bin
+bin/
+.idea/
+.vscode
+cdn-dispatch
+cmd/ipv4.ipdb
+/ipv4.awdb
+cmd/cloud/internal/test
+/.gomodcache/
+/.gocache/
+.cache/
+node_modules/
+.DS_Store
+frontend/public/drawio/

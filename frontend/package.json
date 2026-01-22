@@ -1,0 +1,30 @@
+{
+  "name": "mark-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "postinstall": "node scripts/setup-drawio.mjs"
+  },
+  "dependencies": {
+    "@mdit/plugin-katex": "^0.21.0",
+    "katex": "^0.16.11",
+    "mammoth": "^1.8.0",
+    "markdown-it": "^14.1.0",
+    "markdown-it-anchor": "^9.0.0",
+    "markdown-it-toc-done-right": "^4.2.0",
+    "mermaid": "^10.9.5",
+    "papaparse": "^5.5.1",
+    "read-excel-file": "^5.8.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vue-tsc": "^2.1.0"
+  }
+}
